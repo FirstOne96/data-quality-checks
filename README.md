@@ -55,8 +55,8 @@ This repository does not contain the raw data or the SQLite database file to adh
 ### 5. Missing Product Description
 * **What it verifies:** Ensures every transaction includes a human-readable product description.
 * **DQ Dimension:** Completeness
-* **Severity:** **Warning** (Product-level dashboards will show blanks, though total revenue can still be calculated using the StockCode).
-* **Result:** Found [Insert your count here] rows ([Insert % here]%) violating this rule.
+* **Severity:** **Warning** (Product-level dashboards will show blanks).
+* **Result:** Found 1454 rows (0.27%) violating this rule.
 <img width="811" height="63" alt="image" src="https://github.com/user-attachments/assets/4a212b82-423c-4f00-adb5-a70003bbd0ca" />
 
 ---
